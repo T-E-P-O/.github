@@ -74,12 +74,11 @@ L'organizzazione GitHub **[T-E-P-O](https://github.com/T-E-P-O)** adotta una rig
 
 | Repository | Descrizione e Contenuto | Stato |
 |:---|:---|:---:|
-| **[TEPO/TEPO](https://github.com/T-E-P-O/TEPO)** | Repository di produzione del software. Include il backend Java 21 / Spring Boot 3 con Google OR-Tools CP-SAT, il frontend React 18 / TypeScript / Vite, le suite di test automatizzati (119 test backend, 69 frontend) e la configurazione Docker e Render. | Attivo |
+| **[TEPO/TEPO](https://github.com/T-E-P-O/TEPO)** | Repository di produzione del software. Include il backend Java 21 / Spring Boot 3 con Google OR-Tools CP-SAT, il frontend React 18 / TypeScript / Vite, le suite di test automatizzati (138 test backend, 70 frontend) e la configurazione Docker e Render. | Attivo |
 | **[TEPO/D1](https://github.com/T-E-P-O/D1)** | Deliverable D1 — Requirements Engineering. Documento accademico LaTeX (64 pagine) sincronizzato con Overleaf, recante specifiche formali dei requisiti funzionali e non funzionali, Use Case, User Stories INVEST, Wireframe e Matrice di Tracciabilità. | Rilasciato |
 | **[TEPO/D2](https://github.com/T-E-P-O/D2)** | Deliverable D2 — Architectural Design & Testing. Specifica dell'architettura di sistema, protocollo formale di collaudo e test plan. | In corso |
 | **[TEPO/tepobozza](https://github.com/T-E-P-O/tepobozza)** | Repository di integrazione e testing continuo. Ambiente integrato con i 10 rami funzionali didattici consolidati sul ramo principale `main`. | Sincronizzato |
-| **[TEPO/D3](https://github.com/T-E-P-O/D3)** | Deliverable D3 — Quality Assurance & Test Verification. Report di collaudo, metriche di copertura del codice e analisi statica. | Pianificato |
-| **[TEPO/D4](https://github.com/T-E-P-O/D4)** | Deliverable D4 — Final Handover & User Manuals. Manuale d'uso per il personale tecnico del Comune di Trento e relazione conclusiva. | Pianificato |
+| **[TEPO/D3](https://github.com/T-E-P-O/D3)** | Deliverable D3 — Report Finale. Organizzazione del lavoro, ruoli e attivita, carico e distribuzione del lavoro, criticita, autovalutazione, video per la challenge e business plan. | Rilasciato |
 
 ---
 
