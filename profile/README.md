@@ -9,7 +9,7 @@
 
   <br />
 
-  [![Live Demo on Render](https://img.shields.io/badge/Render-Live%20Demo-46E3B7?style=for-the-badge&logo=render&logoColor=white)](https://tepobozza.onrender.com)
+  [![Live Demo on Render](https://img.shields.io/badge/Render-Live%20Demo-46E3B7?style=for-the-badge&logo=render&logoColor=white)](https://tepo.onrender.com)
   [![Java 21](https://img.shields.io/badge/Java-21-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)](https://www.oracle.com/java/)
   [![Spring Boot 3](https://img.shields.io/badge/Spring_Boot-3.3.4-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)](https://spring.io/projects/spring-boot)
   [![Google OR-Tools](https://img.shields.io/badge/OR--Tools-CP--SAT_9.11-4285F4?style=for-the-badge&logo=google&logoColor=white)](https://developers.google.com/optimization)
@@ -20,7 +20,7 @@
 
   <br />
 
-  [**Demo Applicativa Online**](https://tepobozza.onrender.com) &nbsp;|&nbsp; [**Repository Principale (TEPO)**](https://github.com/T-E-P-O/TEPO) &nbsp;|&nbsp; [**Deliverable D1 (Requisiti)**](https://github.com/T-E-P-O/D1) &nbsp;|&nbsp; [**Deliverable D2 (Architettura)**](https://github.com/T-E-P-O/D2) &nbsp;|&nbsp; [**Sandbox (tepobozza)**](https://github.com/T-E-P-O/tepobozza)
+  [**Demo Applicativa Online**](https://tepo.onrender.com) &nbsp;|&nbsp; [**Repository Principale (TEPO)**](https://github.com/T-E-P-O/TEPO) &nbsp;|&nbsp; [**Deliverable D1 (Requisiti)**](https://github.com/T-E-P-O/D1) &nbsp;|&nbsp; [**Deliverable D2 (Architettura)**](https://github.com/T-E-P-O/D2)
 
 </div>
 
@@ -76,8 +76,7 @@ L'organizzazione GitHub **[T-E-P-O](https://github.com/T-E-P-O)** adotta una rig
 |:---|:---|:---:|
 | **[TEPO/TEPO](https://github.com/T-E-P-O/TEPO)** | Repository di produzione del software. Include il backend Java 21 / Spring Boot 3 con Google OR-Tools CP-SAT, il frontend React 18 / TypeScript / Vite, le suite di test automatizzati (138 test backend, 70 frontend) e la configurazione Docker e Render. | Attivo |
 | **[TEPO/D1](https://github.com/T-E-P-O/D1)** | Deliverable D1 — Requirements Engineering. Documento accademico LaTeX (64 pagine) sincronizzato con Overleaf, recante specifiche formali dei requisiti funzionali e non funzionali, Use Case, User Stories INVEST, Wireframe e Matrice di Tracciabilità. | Rilasciato |
-| **[TEPO/D2](https://github.com/T-E-P-O/D2)** | Deliverable D2 — Architectural Design & Testing. Specifica dell'architettura di sistema, protocollo formale di collaudo e test plan. | In corso |
-| **[TEPO/tepobozza](https://github.com/T-E-P-O/tepobozza)** | Repository di integrazione e testing continuo. Ambiente integrato con i 10 rami funzionali didattici consolidati sul ramo principale `main`. | Sincronizzato |
+| **[TEPO/D2](https://github.com/T-E-P-O/D2)** | Deliverable D2 — Architectural Design & Testing. Specifica dell'architettura di sistema, protocollo formale di collaudo e test plan. | Rilasciato |
 | **[TEPO/D3](https://github.com/T-E-P-O/D3)** | Deliverable D3 — Report Finale. Organizzazione del lavoro, ruoli e attivita, carico e distribuzione del lavoro, criticita, autovalutazione, video per la challenge e business plan. | Rilasciato |
 
 ---
