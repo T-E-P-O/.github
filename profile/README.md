@@ -39,7 +39,7 @@ Il sistema **TEPO** (Trento Energy Portfolio Optimizer) formalizza tale problema
 Il sistema adotta un principio architetturale rigoroso fondato sulla separazione delle responsabilità e sul controllo umano obbligatorio (*Human-in-the-Loop*):
 
 > ### Il Principio Fondamentale
-> **« L'algoritmo propone. L'utente confronta. L'amministrazione decide. »**
+> **« L'AI propone. L'utente confronta. Il Comune decide. »**
 >
 > I moduli di assistenza e precompilazione operano esclusivamente in lettura e suggerimento, privi di permessi di scrittura sul modello matematico o sui registri comunali. La risoluzione del portafoglio è affidata al motore deterministico Google OR-Tools, con garanzia di convergenza all'ottimo e riproducibilità certificata tramite hash canonico. La decisione finale resta in capo ai funzionari e agli organi decisionali dell'ente.
 
