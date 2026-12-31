@@ -74,7 +74,7 @@ L'organizzazione GitHub **[T-E-P-O](https://github.com/T-E-P-O)** adotta una rig
 
 | Repository | Descrizione e Contenuto | Stato |
 |:---|:---|:---:|
-| **[TEPO/TEPO](https://github.com/T-E-P-O/TEPO)** | Repository di produzione del software. Include il backend Java 21 / Spring Boot 3 con Google OR-Tools CP-SAT, il frontend React 18 / TypeScript / Vite, le suite di test automatizzati (138 test backend, 70 frontend) e la configurazione Docker e Render. | Attivo |
+| **[TEPO/TEPO](https://github.com/T-E-P-O/TEPO)** | Repository di produzione del software. Include il backend Java 21 / Spring Boot 3 con Google OR-Tools CP-SAT, il frontend React 18 / TypeScript / Vite, le suite di test automatizzati backend e frontend eseguite in CI e la configurazione Docker e Render. | Attivo |
 | **[TEPO/D1](https://github.com/T-E-P-O/D1)** | Deliverable D1 — Requirements Engineering. Documento accademico LaTeX (64 pagine) sincronizzato con Overleaf, recante specifiche formali dei requisiti funzionali e non funzionali, Use Case, User Stories INVEST, Wireframe e Matrice di Tracciabilità. | Rilasciato |
 | **[TEPO/D2](https://github.com/T-E-P-O/D2)** | Deliverable D2 — Architectural Design & Testing. Specifica dell'architettura di sistema, protocollo formale di collaudo e test plan. | Rilasciato |
 | **[TEPO/D3](https://github.com/T-E-P-O/D3)** | Deliverable D3 — Report Finale. Organizzazione del lavoro, ruoli e attivita, carico e distribuzione del lavoro, criticita, autovalutazione, video per la challenge e business plan. | Rilasciato |
@@ -158,7 +158,7 @@ Al completamento della procedura di avvio:
 ### Esecuzione della Suite di Verifica
 
 ```bash
-# Esecuzione della suite di test backend (119 unit e integration test)
+# Esecuzione della suite di test backend
 cd backend
 mvn clean test
 
