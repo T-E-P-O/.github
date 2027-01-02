@@ -20,7 +20,7 @@
 
   <br />
 
-  [**Demo Applicativa Online**](https://tepo.onrender.com) &nbsp;|&nbsp; [**Repository Principale (TEPO)**](https://github.com/T-E-P-O/TEPO) &nbsp;|&nbsp; [**Deliverable D1 (Requisiti)**](https://github.com/T-E-P-O/D1) &nbsp;|&nbsp; [**Deliverable D2 (Architettura)**](https://github.com/T-E-P-O/D2)
+  [**Demo Applicativa Online**](https://tepo.onrender.com) &nbsp;|&nbsp; [**Repository Principale (TEPO)**](https://github.com/T-E-P-O/TEPO) &nbsp;|&nbsp; [**Deliverable D1 (Requisiti)**](https://github.com/T-E-P-O/D1) &nbsp;|&nbsp; [**Deliverable D2 (Architettura)**](https://github.com/T-E-P-O/D2) &nbsp;|&nbsp; [**Deliverable D3 (Report Finale)**](https://github.com/T-E-P-O/D3)
 
 </div>
 
@@ -41,19 +41,19 @@ Il sistema adotta un principio architetturale rigoroso fondato sulla separazione
 > ### Il Principio Fondamentale
 > **« L'AI propone. L'utente confronta. Il Comune decide. »**
 >
-> I moduli di assistenza e precompilazione operano esclusivamente in lettura e suggerimento, privi di permessi di scrittura sul modello matematico o sui registri comunali. La risoluzione del portafoglio è affidata al motore deterministico Google OR-Tools, con garanzia di convergenza all'ottimo e riproducibilità certificata tramite hash canonico. La decisione finale resta in capo ai funzionari e agli organi decisionali dell'ente.
+> I moduli di assistenza e precompilazione operano esclusivamente in lettura e suggerimento, privi di permessi di scrittura sul modello matematico o sui registri comunali. La risoluzione del portafoglio è affidata al motore deterministico Google OR-Tools, con dichiarazione esplicita dello stato del solver (ottimalità provata solo a stato OPTIMAL entro i timeout) e riproducibilità tramite hash canonico. La decisione finale resta in capo ai funzionari e agli organi decisionali dell'ente.
 
 ---
 
 ## Interfaccia Operativa ("Strumento Civico")
 
 L'interfaccia utente adotta il design system editoriale **Strumento Civico**, strutturato su due registri di fruizione a elevata leggibilità e conformi agli standard di accessibilità istituzionale:
-- **Registro Relazione**: palette chiara e impaginazione documentale, ottimizzata per revisioni d'ufficio, videoproiezioni e stampa formale di relazioni tecniche.
-- **Registro Sala Operativa**: palette scura ad alto contrasto, concepita per sessioni prolungate di analisi dati, calcolo combinatorio e monitoraggio cartografico.
+- **Tema Chiaro**: palette chiara e impaginazione documentale, ottimizzata per revisioni d'ufficio, videoproiezioni e stampa formale di relazioni tecniche.
+- **Tema Scuro**: palette scura ad alto contrasto, concepita per sessioni prolungate di analisi dati, calcolo combinatorio e monitoraggio cartografico.
 
-| Dashboard Operativa (Registro Relazione) | Dossier di Risultato con Audit Strip |
+| Dashboard (tema Chiaro) | Dossier di Risultato con Audit Strip |
 |:---:|:---:|
-| <img src="./img/dashboard-relazione.png" alt="Dashboard Relazione" width="480" /> | <img src="./img/risultato.png" alt="Dossier Risultato" width="480" /> |
+| <img src="./img/dashboard-chiaro.png" alt="Dashboard tema Chiaro" width="480" /> | <img src="./img/risultato.png" alt="Dossier Risultato" width="480" /> |
 | *Indicatori sintetici, stato del catalogo e percorso decisionale.* | *Hash canonico dello scenario, motivazioni formali e allocazione.* |
 
 | Analisi Differenziale What-If (Scenario A vs B) | Cartografia Territoriale degli Edifici |
@@ -63,7 +63,7 @@ L'interfaccia utente adotta il design system editoriale **Strumento Civico**, st
 
 <div align="center">
   <img src="./img/sensibilita.png" alt="Analisi di Sensibilità Parametrica sul Budget" width="750" />
-  <p><em>Analisi di sensibilità parametrica: campionamento del budget da 3 a 51 iterazioni per l'identificazione di interventi stabili, oscillanti ed esclusi.</em></p>
+  <p><em>Analisi di sensibilità parametrica: sweep deterministico del budget da 3 a 51 punti per l'identificazione di interventi stabili, oscillanti ed esclusi.</em></p>
 </div>
 
 ---
@@ -75,7 +75,7 @@ L'organizzazione GitHub **[T-E-P-O](https://github.com/T-E-P-O)** adotta una rig
 | Repository | Descrizione e Contenuto | Stato |
 |:---|:---|:---:|
 | **[TEPO/TEPO](https://github.com/T-E-P-O/TEPO)** | Repository di produzione del software. Include il backend Java 21 / Spring Boot 3 con Google OR-Tools CP-SAT, il frontend React 18 / TypeScript / Vite, le suite di test automatizzati backend e frontend eseguite in CI e la configurazione Docker e Render. | Attivo |
-| **[TEPO/D1](https://github.com/T-E-P-O/D1)** | Deliverable D1 — Requirements Engineering. Documento accademico LaTeX (64 pagine) sincronizzato con Overleaf, recante specifiche formali dei requisiti funzionali e non funzionali, Use Case, User Stories INVEST, Wireframe e Matrice di Tracciabilità. | Rilasciato |
+| **[TEPO/D1](https://github.com/T-E-P-O/D1)** | Deliverable D1 — Requirements Engineering. Documento accademico LaTeX sincronizzato con Overleaf, recante specifiche formali dei requisiti funzionali e non funzionali, Use Case, User Stories INVEST, Wireframe e Matrice di Tracciabilità. | Rilasciato |
 | **[TEPO/D2](https://github.com/T-E-P-O/D2)** | Deliverable D2 — Architectural Design & Testing. Specifica dell'architettura di sistema, protocollo formale di collaudo e test plan. | Rilasciato |
 | **[TEPO/D3](https://github.com/T-E-P-O/D3)** | Deliverable D3 — Report Finale. Organizzazione del lavoro, ruoli e attivita, carico e distribuzione del lavoro, criticita, autovalutazione, video per la challenge e business plan. | Rilasciato |
 
